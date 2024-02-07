@@ -113,7 +113,7 @@ Examinons chacune de ces étapes :
 
 
 À la fin de ces étapes, il sera invité à confirmer ou annuler la sauvegarde, ce qui entraîne trois scénarios potentiels :
--	Renvoie d’erreur pour plusieurs raisons : plus d’espace disponibles, configuration incorrecte => il y a donc la possibilité de visualiser les fichiers de logs 
+-	Renvoie d’erreur pour plusieurs raisons : plus d’espace disponibles, configuration incorrecte => il y a donc possibilité de visualiser les fichiers de logs 
 -	Annulation de la sauvegarde selon l’utilisateur
 -	Démarrage de la sauvegarde : possibilité de visualiser l’état de la sauvegarde
 
