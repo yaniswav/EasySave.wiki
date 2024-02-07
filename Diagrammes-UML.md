@@ -35,7 +35,22 @@ comme le nom, les fichiers source et cible, la taille des fichiers, le temps de 
 
 ## Diagrammes de séquence
 
+Vous retrouverez ci-dessous le diagramme de séquence qui illustre les interactions entre les objets et les acteurs au sein du logiciel de sauvegarde.
 
+![Diagramme de séquence V1 drawio (1)](https://github.com/yaniswav/EasySave/assets/98279610/6a6c9a1a-8bcb-4a89-a5a4-e425d450b44e)
+
+Voici les étapes majeures de la sauvegarde :
+ 
+1. L'utilisateur interagira avec la console en définissant les paramètres nécessaires pour lancer la sauvegarde.
+2. La console sera responsable de transmettre la demande de sauvegarde au système de sauvegarde.
+3. Le système de sauvegarde prendra en charge l'initiation de la sauvegarde.
+4. **Durant la sauvegarde :**
+- Le système de sauvegarde récupérera les fichiers à sauvegarder.
+- Le système de sauvegarde se chargera de les écrire dans le répertoire de destination.
+
+5. **Fin de sauvegarde** : Le système de sauvegarde informe la console de la fin de sauvegarde.
+
+_Durant l'intégralité du processus, le système de sauvegarde écrira chaque action effectuée dans le fichier de journal et procédera également à la mise à jour du fichier de statut._
 
 ## Diagramme de cas d'utilisation 
 
