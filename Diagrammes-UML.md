@@ -105,17 +105,11 @@ Une fois dans l’interface, l’utilisateur aura plusieurs choix, il pourra :
 
 Examinons chacune de ces étapes : 
 
-•	Création de sauvegarde : 
+•	Création de sauvegarde : Afin de créer la sauvegarde, l'utilisateur devra effectuer la configuration. Cela implique de spécifier le type de sauvegarde, de définir la source des fichiers à sauvegarder, ainsi que de choisir la destination.
 
-Afin de créer la sauvegarde, l'utilisateur devra effectuer la configuration. Cela implique de spécifier le type de sauvegarde, de définir la source des fichiers à sauvegarder, ainsi que de choisir la destination.
+•	Modification de la sauvegarde : Il existe plusieurs options pour personnaliser la sauvegarde, telles que la possibilité de modifier le nom, le type de sauvegarde, etc.
 
-•	Modification de la sauvegarde :
-
-Il existe plusieurs options pour personnaliser la sauvegarde, telles que la possibilité de modifier le nom, le type de sauvegarde, etc.
-
-•	Suppression sauvegarde : 
-
-L’utilisateur pourra décider de la sauvegarde à supprimer.
+•	Suppression sauvegarde : L’utilisateur pourra décider de la sauvegarde à supprimer.
 
 
 À la fin de ces étapes, il sera invité à confirmer ou annuler la sauvegarde, ce qui entraîne trois scénarios potentiels :
