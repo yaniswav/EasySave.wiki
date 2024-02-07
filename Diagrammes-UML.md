@@ -1,6 +1,37 @@
 ## Diagramme de classe
 
+![Classe drawio (1)](https://github.com/yaniswav/EasySave/assets/116546117/dc9ee57c-e38a-42e4-94c6-5371f8488759)
 
+Le diagramme de classe représente l'architecture du logiciel de sauvegarde EasySave. Voici une
+explication détaillée :
+
+1. **BackupManager**
+: Il s'agit de la classe centrale gérant les sauvegardes. Elle utilise une liste de travaux
+de sauvegarde (BackupJobs) et une stratégie de gestion de sauvegarde (IBackupManagerStrategy). Elle
+offre des méthodes pour ajouter, exécuter et obtenir des informations sur les travaux de sauvegarde.
+
+2. **IBackupManagerStrategy**
+: C'est une interface définissant la méthode ExecuteBackupJob qui est
+implémentée par des stratégies spécifiques comme SequentiallyBackupManagerStrategy et
+MonoBackupManagerStrategy.
+
+3. **BackupJob**
+: Cette classe représente un travail de sauvegarde individuel avec des détails tels que le
+nom, les répertoires source et cible, et le type de sauvegarde (complet ou différentiel).
+
+4. **BackupState**
+: Représente l'état d'une sauvegarde, incluant des informations telles que le nom, l'heure,
+l'état (actif, fini, échoué), la progression, et les détails sur les fichiers à sauvegarder.
+
+5. **BackupLog**
+: Gère l'écriture des informations de sauvegarde dans un fichier log, incluant des détails
+comme le nom, les fichiers source et cible, la taille des fichiers, le temps de transfert, etc.
+
+6. **DirectoryInfos**
+: Fournit des informations sur les répertoires, telles que la taille et le nombre de fichiers.
+
+7. **IBackupJobStrategy**
+: Cette interface définit la stratégie d'exécution d'un travail de sauvegarde.
 
 ## Diagrammes de séquence
 
@@ -8,6 +39,40 @@
 
 ## Diagramme de cas d'utilisation 
 
+![image](https://github.com/yaniswav/EasySave/assets/116546117/0cde25ce-e9f5-42a7-b114-9782ca49f3a1)
+
+L'objectif d'un diagramme de cas d'utilisation est de représenter les différentes façons dont un utilisateur peut interagir
+avec un système.
+Le système, dans notre cas présent est le logiciel de sauvegarde.
+
+1. "**User**"
+: Représente l'acteur, c'est-à-dire la personne qui interagit avec le logiciel de sauvegarde.
+
+2. "**Backup software**"
+: C'est le système ou l'application de sauvegarde qui offre différentes fonctionnalités à l'utilisateur.
+
+3. "**Creation of one or more savejob(s)**"
+: Cas d'utilisation où l'utilisateur peut créer un ou plusieurs travaux de
+sauvegarde.
+
+4. "**Edit of a savejob**"
+: Cas d'utilisation où l'utilisateur peut modifier les détails d'un travail de sauvegarde existant. C'est
+un processus inclusif qui nécessite l'entrée de données.
+
+5. "**Deletion of one or more savejob(s)**"
+: Cas d'utilisation permettant à l'utilisateur de supprimer un ou plusieurs
+travaux de sauvegarde.
+
+6. "**Enter data**"
+: Ce cas d'utilisation étendu est nécessaire pour l'édition d'un travail de sauvegarde. Cela implique que
+l'utilisateur doit entrer des données pour modifier un travail de sauvegarde.
+
+7. "**Request for execution**"
+: L'utilisateur demande l'exécution d'un ou de plusieurs travaux de sauvegarde.
+
+8. "**Execution of one or more savejob(s)**"
+: C'est le processus qui est déclenché après une demande d'exécution, où
+le ou les travaux de sauvegarde sont effectivement exécutés.
 
 
 ## Diagramme d'activités
