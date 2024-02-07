@@ -92,3 +92,34 @@ le ou les travaux de sauvegarde sont effectivement exécutés.
 
 ## Diagramme d'activités
 
+Vous retrouverez ci-dessous le diagramme d'activité, qui illustre les actions possibles sur notre logiciel de sauvegarde.
+
+![Diagramme d'activité V1 drawio (1)](https://github.com/yaniswav/EasySave/assets/98279610/55c135b6-d167-4fa6-b86a-f9f509840b7c)
+
+Lors de la première utilisation, l'utilisateur sera invité à sélectionner la langue pour l'usage du logiciel. Tandis que pour les prochaines utilisations, il ne sera pas nécessaire de faire à nouveau ce choix.
+
+Une fois dans l’interface, l’utilisateur aura plusieurs choix, il pourra :
+-	Créer une sauvegarde ;
+-	Modifier une sauvegarde ;
+-	Supprimer une sauvegarde ;
+
+Examinons chacune de ces étapes : 
+
+•	Création de sauvegarde : 
+
+Afin de créer la sauvegarde, l'utilisateur devra effectuer la configuration. Cela implique de spécifier le type de sauvegarde, de définir la source des fichiers à sauvegarder, ainsi que de choisir la destination.
+
+•	Modification de la sauvegarde :
+
+Il existe plusieurs options pour personnaliser la sauvegarde, telles que la possibilité de modifier le nom, le type de sauvegarde, etc.
+
+•	Suppression sauvegarde : 
+
+L’utilisateur pourra décider de la sauvegarde à supprimer.
+
+
+À la fin de ces étapes, il sera invité à confirmer ou annuler la sauvegarde, ce qui entraîne trois scénarios potentiels :
+-	Renvoie d’erreur pour plusieurs raisons : plus d’espace disponibles, configuration incorrecte => il y a donc la possibilité de visualiser les fichiers de logs 
+-	Annulation de la sauvegarde selon l’utilisateur
+-	Démarrage de la sauvegarde : possibilité de visualiser l’état de la sauvegarde
+
