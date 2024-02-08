@@ -19,7 +19,7 @@ Méthodes Principales :
 Start(): Lance le processus de sauvegarde. Cette méthode est virtuelle, permettant aux classes dérivées de fournir des implémentations spécifiques.
 CopyFileWithBuffer(): Copie les fichiers de la source vers la destination en utilisant un tampon pour optimiser les performances.
 
-* **CompleteBackup.cs & DifferentialBackup.cs ** : Effectue une sauvegarde complète des fichiers et dossiers.
+* **CompleteBackup.cs & DifferentialBackup.cs** : Effectue une sauvegarde complète des fichiers et dossiers.
 Objectif : Ces fichiers étendent la classe BackupModel pour implémenter des stratégies de sauvegarde spécifiques.
 Méthodes Principales (CompleteBackup) :
 Start(): Surcharge la méthode Start de BackupModel pour effectuer une sauvegarde complète.
