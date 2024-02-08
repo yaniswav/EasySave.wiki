@@ -11,6 +11,6 @@
 
 **Support aux Utilisateurs :**
 
-Lors de l'assistance aux utilisateurs, il est crucial de vérifier que leur système répond aux exigences minimales et que le logiciel est installé dans le répertoire correct. En cas de problèmes liés à la configuration ou au fonctionnement, guider les utilisateurs vers l'emplacement des fichiers de configuration peut aider à résoudre des problèmes spécifiques ou à optimiser les performances.
+Lors de l'assistance aux utilisateurs, il est important de vérifier que leur système répond aux exigences minimales et que le logiciel est installé dans le répertoire correct. En cas de problèmes liés à la configuration ou au fonctionnement, guider les utilisateurs vers l'emplacement des fichiers de configuration peut aider à résoudre des problèmes spécifiques ou à optimiser les performances.
 
 Ce guide vise à équiper les équipes de support avec les connaissances nécessaires pour fournir une assistance efficace, garantissant que les utilisateurs puissent pleinement tirer parti des capacités d'EasySave pour leurs besoins de sauvegarde.
