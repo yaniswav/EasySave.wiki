@@ -25,8 +25,7 @@ Pour réaliser la sauvegarde, vous devrez configurer :
 - répertoire source ;
 - répertoire destination ;
 - type de sauvegarde : 
-* sauvegarde complète ;
-* sauvegarde différentielle ;
+    sauvegarde complète, sauvegarde différentielle ;
 
 ## Modification de la sauvegarde 
 
