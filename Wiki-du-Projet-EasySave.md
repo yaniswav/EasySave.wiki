@@ -14,28 +14,36 @@ Le projet est organisé en plusieurs dossiers et fichiers clés :
 * **ViewModel**: Inclut le fichier **ViewModel.cs** qui fait le lien entre la vue et le modèle.
 
 ## BackupModel.cs
-Cette classe définit la structure de base d'un travail de sauvegarde avec les propriétés **Name**, **SourceDir**, **DestinationDir** et **Type**. Elle comprend deux sous-classes :
+Objectif : Définit la structure de base et les fonctionnalités d'un travail de sauvegarde.
+Méthodes Principales :
+Start(): Lance le processus de sauvegarde. Cette méthode est virtuelle, permettant aux classes dérivées de fournir des implémentations spécifiques.
+CopyFileWithBuffer(): Copie les fichiers de la source vers la destination en utilisant un tampon pour optimiser les performances.
 
-* **CompleteBackup** : Effectue une sauvegarde complète des fichiers et dossiers.
-* **DifferentialBackup** : Prévue pour implémenter une sauvegarde différentielle (non implémentée dans l'exemple).
+* **CompleteBackup.cs & DifferentialBackup.cs ** : Effectue une sauvegarde complète des fichiers et dossiers.
+Objectif : Ces fichiers étendent la classe BackupModel pour implémenter des stratégies de sauvegarde spécifiques.
+Méthodes Principales (CompleteBackup) :
+Start(): Surcharge la méthode Start de BackupModel pour effectuer une sauvegarde complète.
 
 ## ConfigModel.cs
-Gère le chargement des configurations des travaux de sauvegarde et des paramètres locaux à partir des fichiers JSON. Permet également d'ajouter de nouveaux travaux de sauvegarde.
+Objectif : Gère le chargement des configurations de l'application et des travaux de sauvegarde à partir des fichiers JSON.
+Méthodes Principales :
+LoadBackupJobs(): Charge les configurations des travaux de sauvegarde.
 
 ## LoggingModel.cs
-Fournit une structure pour les entrées de journalisation (LogEntry) et un modèle pour la gestion de ces entrées (LogModel).
+Objectif : Gère la journalisation des détails des travaux de sauvegarde.
+Méthodes Principales :
+LogFileTransfer(): Journalise les détails du transfert de fichiers pendant les sauvegardes.
+
+## View.cs & ViewModel.cs
+Objectif : Facilite l'interaction de l'utilisateur avec l'application console.
+Méthodes Principales (View) :
+DisplayMenu(): Affiche le menu principal et gère les sélections de l'utilisateur.
 
 ## backupConfig.json
 Un fichier de configuration qui contient une liste des travaux de sauvegarde configurés.
 
 ## localesConfig.json
 Stocke les informations sur les paramètres locaux et les langues disponibles pour l'application.
-
-## View.cs
-Contient la classe **View** qui utilise **ResourceManager** pour afficher les messages internationalisés à l'utilisateur et gérer le menu de l'application.
-
-## ViewModel.cs
-Actuellement un squelette pour une future implémentation de la logique de traitement des commandes de l'utilisateur.
 
 ## easySave-console.csproj
 Le fichier projet pour la construction de l'application avec MSBuild. Spécifie les paramètres tels que le framework cible et les fichiers à inclure.
