@@ -15,7 +15,7 @@
 
 **Solution :**
 
-Vérification de l'Espace Disponible : Assurez-vous qu'il y a suffisamment d'espace sur les lecteurs de sauvegarde cibles. Les utilisateurs doivent nettoyer les fichiers inutiles ou choisir un lecteur avec plus d'espace disponible.
+**Vérification de l'Espace Disponible :** Assurez-vous qu'il y a suffisamment d'espace sur les lecteurs de sauvegarde cibles. Les utilisateurs doivent nettoyer les fichiers inutiles ou choisir un lecteur avec plus d'espace disponible.
 
 **Support aux Utilisateurs :**
 
