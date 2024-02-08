@@ -9,6 +9,14 @@
 **3. Emplacements des Fichiers de Configuration**
 * **Configuration Spécifique à l'Utilisateur :** Les fichiers de configuration pour EasySave se trouvent dans **C:\Users[Nom d'Utilisateur]\AppData\Roaming\EasySave**. Ce répertoire est choisi pour sa sécurité et son accessibilité spécifique à l'utilisateur, permettant des paramètres logiciels personnalisés qui sont uniques au profil de chaque utilisateur sur un système Windows.
 
+
+**4. Résolution des Problèmes de Stockage**
+* Les utilisateurs peuvent rencontrer des problèmes de stockage, tels que l'espace insuffisant pour les sauvegardes. Ces problèmes peuvent empêcher la réalisation de sauvegardes réussies et nécessitent une résolution rapide.
+
+**Solution :**
+
+Vérification de l'Espace Disponible : Assurez-vous qu'il y a suffisamment d'espace sur les lecteurs de sauvegarde cibles. Les utilisateurs doivent nettoyer les fichiers inutiles ou choisir un lecteur avec plus d'espace disponible.
+
 **Support aux Utilisateurs :**
 
 Lors de l'assistance aux utilisateurs, il est important de vérifier que leur système répond aux exigences minimales et que le logiciel est installé dans le répertoire correct. En cas de problèmes liés à la configuration ou au fonctionnement, guider les utilisateurs vers l'emplacement des fichiers de configuration peut aider à résoudre des problèmes spécifiques ou à optimiser les performances.
