@@ -25,14 +25,15 @@ Pour réaliser la sauvegarde, vous devrez configurer :
 - répertoire source ;
 - répertoire destination ;
 - type de sauvegarde : 
--> sauvegarde complète ;
--> sauvegarde différentiel ;
+* sauvegarde complète ;
+* sauvegarde différentielle ;
 
 ## Modification de la sauvegarde 
 
 Vous avez aussi la possibilité de modifier la sauvegarde. Vous pourriez modifier : 
-- le type : complète, différentiel
-- l'emplacement :
+- le type : complète, différentielle:
+- l'emplacement ;
+- le nom;
 
 # 5. Support 
 
