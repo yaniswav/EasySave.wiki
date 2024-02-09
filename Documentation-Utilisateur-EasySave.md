@@ -8,7 +8,12 @@ Avant d'installer le logiciel de sauvegarde EasySave, assurez-vous que votre sys
 * Système d'exploitation : Windows 10 ; Windows 11
 * Droits administrateur sur la machine
 
-# 3. Lancement sauvegarde
+# 3. Installation du logiciel EasySave
+
+Vous aurez à votre disposition un fichier exécutable pour installer EasySave.
+Suivez ensuite les instructions à l'écran pour compléter l'installation.
+
+# 4. Lancement sauvegarde
 
 Lors du premier démarrage, vous serez amener à choisir la langue du logiciel (anglais ou français). 
 Une fois le choix fait, vous aurez la possibilité de réaliser une sauvegarde, de la modifier ou bien la supprimer.
