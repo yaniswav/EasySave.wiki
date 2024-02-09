@@ -33,6 +33,6 @@ Vous avez aussi la possibilité de modifier la sauvegarde. Vous pourriez modifie
 - l'emplacement ;
 - le nom;
 
-# 4. Support 
+# 5. Support 
 
 Si vous avez besoin d'assistance supplémentaire, veuillez contacter notre support technique par e-mail à support@easysave.com .
