@@ -14,28 +14,28 @@ Le projet est organisé en plusieurs dossiers et fichiers clés :
 * **ViewModel**: Inclut le fichier **ViewModel.cs** qui fait le lien entre la vue et le modèle.
 
 ## BackupModel.cs
-Objectif : Définit la structure de base et les fonctionnalités d'un travail de sauvegarde.
+Définit la structure de base et les fonctionnalités d'un travail de sauvegarde.
 Méthodes Principales :
 Start(): Lance le processus de sauvegarde. Cette méthode est virtuelle, permettant aux classes dérivées de fournir des implémentations spécifiques.
 CopyFileWithBuffer(): Copie les fichiers de la source vers la destination en utilisant un tampon pour optimiser les performances.
 
 * **CompleteBackup.cs & DifferentialBackup.cs** : Effectue une sauvegarde complète des fichiers et dossiers.
-Objectif : Ces fichiers étendent la classe BackupModel pour implémenter des stratégies de sauvegarde spécifiques.
+Ces fichiers étendent la classe BackupModel pour implémenter des stratégies de sauvegarde spécifiques.
 Méthodes Principales (CompleteBackup) :
 Start(): Surcharge la méthode Start de BackupModel pour effectuer une sauvegarde complète.
 
 ## ConfigModel.cs
-Objectif : Gère le chargement des configurations de l'application et des travaux de sauvegarde à partir des fichiers JSON.
+Gère le chargement des configurations de l'application et des travaux de sauvegarde à partir des fichiers JSON.
 Méthodes Principales :
 LoadBackupJobs(): Charge les configurations des travaux de sauvegarde.
 
 ## LoggingModel.cs
-Objectif : Gère la journalisation des détails des travaux de sauvegarde.
+Gère la journalisation des détails des travaux de sauvegarde.
 Méthodes Principales :
 LogFileTransfer(): Journalise les détails du transfert de fichiers pendant les sauvegardes.
 
 ## View.cs & ViewModel.cs
-Objectif : Facilite l'interaction de l'utilisateur avec l'application console.
+Facilite l'interaction de l'utilisateur avec l'application console.
 Méthodes Principales (View) :
 DisplayMenu(): Affiche le menu principal et gère les sélections de l'utilisateur.
 
