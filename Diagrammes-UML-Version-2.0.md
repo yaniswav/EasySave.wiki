@@ -12,3 +12,8 @@ Vous retrouverez ci-dessous le diagramme de séquence qui illustre les interacti
 ![image](https://github.com/yaniswav/EasySave/assets/116546117/d60072be-8849-4287-aa7b-93d620031b05)
 
 ## Diagramme d'activité
+
+Vous retrouverez ci-dessous le diagramme d'activité, qui illustre les actions possibles sur notre logiciel de sauvegarde.
+
+![image](https://github.com/yaniswav/EasySave/assets/98279610/b58be6e4-45e5-47e9-a587-28a5f03d0e3e)
+
