@@ -35,7 +35,7 @@ comme le nom, les fichiers source et cible, la taille des fichiers, le temps de 
 7. **IBackupJobStrategy**
 : Cette interface définit la stratégie d'exécution d'un travail de sauvegarde.
 
-## Diagrammes de séquence
+## Diagramme de séquence
 
 Vous retrouverez ci-dessous le diagramme de séquence qui illustre les interactions entre les objets et les acteurs au sein du logiciel de sauvegarde.
 
