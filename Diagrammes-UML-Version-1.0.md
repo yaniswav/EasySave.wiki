@@ -1,3 +1,5 @@
+Ci-dessous, vous trouverez les diagrammes UML créés pour la version 1.0 d'EasySave.
+
 ## Diagramme de classe
 
 ![Classe drawio (1)](https://github.com/yaniswav/EasySave/assets/116546117/dc9ee57c-e38a-42e4-94c6-5371f8488759)
