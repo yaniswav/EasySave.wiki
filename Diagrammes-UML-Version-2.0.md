@@ -17,3 +17,11 @@ Vous retrouverez ci-dessous le diagramme d'activité, qui illustre les actions p
 
 ![image](https://github.com/yaniswav/EasySave/assets/98279610/b58be6e4-45e5-47e9-a587-28a5f03d0e3e)
 
+Vous trouverez dans le lien suivant les actions qui étaient possibles à réaliser dans la version 1.0 : 
+[ici](https://github.com/yaniswav/EasySave/wiki/Diagrammes-UML-Version-1.0#diagramme-dactivit%C3%A9s)
+
+Comme vous pouvez le constater, notre logiciel bénéficie de nouvelles fonctionnalités dans cette dernière version. 
+
+Plus spécifiquement, dans les paramètres de sauvegarde, les utilisateurs auront désormais la possibilité de choisir de chiffrer ou non leurs documents. 
+
+En activant le chiffrement, ils pourront également consulter le temps nécessaire à cette opération dans les fichiers de journalisation, qui peuvent être générés dans deux formats différents (XML ou JSON). 
