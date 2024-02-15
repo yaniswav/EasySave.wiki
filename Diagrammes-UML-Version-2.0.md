@@ -36,6 +36,9 @@ Vous retrouverez ci-dessous le diagramme de séquence qui illustre les interacti
 Vous retrouverez [ici](https://github.com/yaniswav/EasySave/wiki/Diagrammes-UML-Version-1.0#diagramme-de-s%C3%A9quence) le diagramme de séquence illustrant les interactions entre les objets et les acteurs flux présent lors de la version 1.0 du logiciel EasySave.
 
 Voyons maintenant voir les nouveautés dans la version 2.0 :
+- Les utilisateurs ont maintenant accès à une interface graphique ;
+- Les utilisateurs ont la possibilités de chiffrer leurs documents ;
+- Les utilisateurs ont la possibilités d'accéder à deux formats de fichiers log (XML ou JSON);
 
 ## Diagramme de cas d'utilisation 
 
@@ -60,7 +63,7 @@ Ces cas d'utilisation reflètent les fonctionnalités clés du logiciel, mettant
 
 Vous retrouverez ci-dessous le diagramme d'activité, qui illustre les actions possibles sur notre logiciel de sauvegarde.
 
-![image](https://github.com/yaniswav/EasySave/assets/98279610/b58be6e4-45e5-47e9-a587-28a5f03d0e3e)
+![diagramme activité v2-Page-2 drawio](https://github.com/yaniswav/EasySave/assets/98279610/e24dbc1e-89de-418c-87f3-fc834d169d24)
 
 Vous trouverez dans le lien suivant les actions qui étaient possibles à réaliser dans la version 1.0 : 
 [ici](https://github.com/yaniswav/EasySave/wiki/Diagrammes-UML-Version-1.0#diagramme-dactivit%C3%A9s)
