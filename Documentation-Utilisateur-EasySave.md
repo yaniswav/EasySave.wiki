@@ -33,14 +33,15 @@ Vous avez aussi la possibilité de modifier la sauvegarde. Vous pourriez modifie
 - l'emplacement ;
 - le nom;
 
-# 5. Version 1.1
+# 5. Nouveautés Version 1.1
 
 La principale nouveauté de la version 1.1 du logiciel EasySave réside dans sa capacité à générer des logs dans deux formats différents : XML et JSON. Les utilisateurs auront la possibilité de sélectionner le format de fichier log de leur choix.
 
-# 6. Version 2.0
+# 6. Nouveautés Version 2.0
 
-
-La version 2.0 inclura une fonctionnalité de détection du logiciel métier, ce qui permettra de mettre fin au processus si un logiciel métier est détecté. De plus, les utilisateurs auront la possibilité de chiffrer les fichiers de logs en utilisant le logiciel externe Cryptosoft, avec l'inclusion du temps de chiffrement dans le fichier log. Enfin, les utilisateurs pourront également effectuer un nombre illimité de sauvegardes.
+Dans la version 2.0, le mode console sera abandonné au profit d'une interface graphique. De plus, une fonctionnalité de détection des logiciels métier sera intégrée, ce qui permettra de mettre fin au processus si un logiciel métier est repéré. Les utilisateurs auront également la possibilité de chiffrer leurs fichiers, le temps de chiffrement sera inclus dans le fichier log. 
+Le chiffrement est implémenté à l'aide du logiciel externe Cryptosoft. 
+Enfin, les utilisateurs pourront effectuer un nombre illimité de sauvegardes.
 
 # 7. Support 
 
