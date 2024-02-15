@@ -24,6 +24,10 @@ Ci-dessous, vous trouverez les diagrammes UML créés pour la version 2.0 d'Easy
 
 Ces classes peuvent interagir avec les autres à travers des mécanismes tels que l'injection de dépendances, les callbacks, ou les événements, sans nécessiter de relations explicites dans le diagramme de classe.
 
+Vous pouvez consulter le diagramme de classe en format PDF, ci-joint : 
+[UML.classe.pdf](https://github.com/yaniswav/EasySave/files/14293191/UML.classe.pdf)
+
+
 ## Diagramme de séquence
 Vous retrouverez ci-dessous le diagramme de séquence qui illustre les interactions entre les objets et les acteurs au sein du logiciel de sauvegarde.
 
