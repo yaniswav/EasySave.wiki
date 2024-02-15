@@ -4,6 +4,26 @@ Ci-dessous, vous trouverez les diagrammes UML créés pour la version 2.0 d'Easy
 
 ![Classe](https://github.com/yaniswav/EasySave/assets/116546117/5d79f885-7579-496a-9185-0a2c55902fe5)
 
+
+ICryptoSoftService & CryptoSoftAdapter : Une interface pour le service de cryptage et son adaptateur, permettant de crypter des fichiers.
+ILogFormatStrategy, JsonLogFormat & XmlLogFormat : Une stratégie d'interface pour la gestion des formats de log avec des implémentations JSON et XML.
+BusinessSoftwareDetector : Composant pour détecter la présence de logiciels spécifiques avant d'exécuter une tâche.
+ProgressConverter : Convertit l'état d'avancement des opérations.
+BackupManager : Coeur du système, gère les tâches de sauvegarde à l'aide d'une stratégie spécifique et maintient une instance unique (singleton).
+BackupJobViewModel : Représente la vue modèle d'un travail de sauvegarde, incluant nom, statut, et progression.
+BackupLog : Enregistre les détails des opérations de sauvegarde, comme les fichiers sources et cibles.
+IBackupManagerStrategy, SequentiallyBackupManagerStrategy & MonoBackupManagerStrategy : Définit une stratégie pour exécuter des tâches de sauvegarde, avec des implémentations pour des exécutions séquentielles ou uniques.
+DirectoryInfos : Fournit des informations sur les dossiers, comme la taille et le nombre de fichiers.
+BackupJob : Représente une tâche de sauvegarde, incluant les répertoires source et cible, et le type de sauvegarde.
+BackupState & BackupStateType : Représente l'état d'une tâche de sauvegarde, y compris son avancement et son statut (Actif, Terminé, Échoué).
+
+
+Indépendance fonctionnelle : Des classes comme ProgressConverter, JsonLogFormat, XmlLogFormat, et DirectoryInfos fournissent des services ou des fonctionnalités qui sont utilisées de manière conditionnelle ou à la demande par d'autres composants du système. Elles sont conçues pour être réutilisables et indépendantes, ce qui leur permet d'être intégrées dans différents points du système sans nécessiter de liens directs permanents.
+
+Modularité : La séparation de ces classes vise à maintenir une architecture modulaire, facilitant la maintenance, l'évolution du système, et la réutilisation des composants dans différents contextes.
+
+Ces classes peuvent interagir avec les autres à travers des mécanismes tels que l'injection de dépendances, les callbacks, ou les événements, sans nécessiter de relations explicites dans le diagramme de classe.
+
 ## Diagramme de séquence
 Vous retrouverez ci-dessous le diagramme de séquence qui illustre les interactions entre les objets et les acteurs au sein du logiciel de sauvegarde.
 
