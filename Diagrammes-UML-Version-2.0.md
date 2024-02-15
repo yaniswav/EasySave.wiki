@@ -4,6 +4,7 @@ Ci-dessous, vous trouverez les diagrammes UML créés pour la version 2.0 d'Easy
 
 ![Classe](https://github.com/yaniswav/EasySave/assets/116546117/5d79f885-7579-496a-9185-0a2c55902fe5)
 
+Le diagramme de classe représente l'architecture du logiciel de sauvegarde EasySave. Voici une explication détaillée :
 
 * **ICryptoSoftService & CryptoSoftAdapter** : Une interface pour le service de cryptage et son adaptateur, permettant de crypter des fichiers.
 * **ILogFormatStrategy, JsonLogFormat & XmlLogFormat** : Une stratégie d'interface pour la gestion des formats de log avec des implémentations JSON et XML.
