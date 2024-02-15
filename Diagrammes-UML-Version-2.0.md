@@ -37,8 +37,9 @@ Vous retrouverez [ici](https://github.com/yaniswav/EasySave/wiki/Diagrammes-UML-
 
 Voyons maintenant voir les nouveautés dans la version 2.0 :
 - Les utilisateurs ont maintenant accès à une interface graphique ;
-- Les utilisateurs ont la possibilités de chiffrer leurs documents ;
-- Les utilisateurs ont la possibilités d'accéder à deux formats de fichiers log (XML ou JSON);
+- Les utilisateurs ont la possibilité de chiffrer leurs documents ;
+- Les utilisateurs ont la possibilité d'accéder à deux formats de fichiers log (XML ou JSON) ;
+- Les utilisateurs ont la possibilité de lancer des sauvegardes illimités ;
 
 ## Diagramme de cas d'utilisation 
 
