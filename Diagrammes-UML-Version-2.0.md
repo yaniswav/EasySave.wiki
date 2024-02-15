@@ -25,8 +25,7 @@ Le diagramme de classe représente l'architecture du logiciel de sauvegarde Easy
 
 Ces classes peuvent interagir avec les autres à travers des mécanismes tels que l'injection de dépendances, les callbacks, ou les événements, sans nécessiter de relations explicites dans le diagramme de classe.
 
-Vous pouvez consulter le diagramme de classe en format PDF, ci-joint : 
-[UML.classe.pdf](https://github.com/yaniswav/EasySave/files/14293191/UML.classe.pdf)
+Vous pouvez consulter le diagramme de classe en format PDF, juste [ici](https://github.com/yaniswav/EasySave/files/14293191/UML.classe.pdf)
 
 
 ## Diagramme de séquence
@@ -41,6 +40,21 @@ Voyons maintenant voir les nouveautés dans la version 2.0 :
 ## Diagramme de cas d'utilisation 
 
 ![image](https://github.com/yaniswav/EasySave/assets/116546117/d60072be-8849-4287-aa7b-93d620031b05)
+
+Ce diagramme de cas d'utilisation illustre les interactions possibles entre un utilisateur et la version 2.0 du logiciel de sauvegarde. Les cas d'utilisation sont les suivants :
+
+* **Create savejobs** : L'utilisateur peut créer des tâches de sauvegarde.
+* **Enter savejob data** : Une fois la tâche créée, l'utilisateur doit saisir les données nécessaires pour la sauvegarde. C'est une étape incluse dans la création d'un savejob.
+* **Request for execution** : L'utilisateur demande l'exécution de la sauvegarde, ce qui est une extension de la saisie des données de sauvegarde.
+* **Detect business software** : Avant l'exécution, le logiciel détecte la présence de logiciels d'entreprise, impliqué dans l'exécution du savejob.
+* **Encrypt files with CryptoSoft** : Les fichiers sont cryptés avec CryptoSoft si l'utilisateur choisit cette option lors de la configuration de la tâche de sauvegarde.
+* **Execute a savejob** : L'exécution effective de la tâche de sauvegarde, incluant toutes les étapes préalables.
+* **Delete a savejob** : L'utilisateur peut supprimer une tâche de sauvegarde existante.
+* **Edit a savejob** : L'utilisateur peut modifier une tâche de sauvegarde existante.
+* **Select log file format** : L'utilisateur sélectionne le format du fichier journal pour la sauvegarde, étape incluse dans la création ou la modification d'un savejob.
+Ces cas d'utilisation reflètent les fonctionnalités clés du logiciel, mettant en lumière l'interaction utilisateur-logiciel et les processus internes du logiciel pour mener à bien les sauvegardes.
+
+
 
 ## Diagramme d'activité
 
