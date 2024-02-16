@@ -1,5 +1,6 @@
 ## Introduction
 
+[ici](https://github.com/yaniswav/EasySave/wiki/Model)
 EasySave est une application console en C# qui permet la gestion de sauvegardes de fichiers et répertoires. Elle offre des fonctionnalités telles que la sauvegarde complète et différentielle, la configuration des travaux de sauvegarde via un fichier JSON, et un système de logs.
 
 ## Structure du Projet
