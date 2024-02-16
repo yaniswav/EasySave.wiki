@@ -15,18 +15,13 @@ Bienvenue sur le wiki du projet **EasySave** développé par **ProSoft**. Ce pro
   - Analyse des modules/classes clés, en se concentrant sur `BackupModel.cs`, `ConfigModel.cs`, `LoggingModel.cs`, `StateModel.cs`, et les vues et viewmodels pour l'interface WPF.
 - [**Logique des Travaux de Sauvegarde**](#logique-des-travaux-de-sauvegarde)
   - Explication détaillée de la création, gestion, et exécution des travaux de sauvegarde, en soulignant les différences entre les sauvegardes complètes et différentielles.
-- [**Journalisation et Gestion de l'État**](#journalisation-et-gestion-de-létat)
-  - Aperçus sur la manière dont l'application enregistre les activités et gère l'état, en mettant l'accent sur la structure et le but des fichiers de log et d'état.
 - [**Guide de l'Interface Utilisateur**](#guide-de-linterface-utilisateur)
   - Pour la version 2.0 et au-delà, inclure un guide sur l'interface utilisateur WPF, expliquant les principales fenêtres et interactions utilisateur.
-- [**Meilleures Pratiques et Décisions de Conception**](#meilleures-pratiques-et-décisions-de-conception)
-  - Discussion sur pourquoi certains modèles (par exemple, le modèle de commande, MVC, MVVM) ont été choisis et comment ils bénéficient au projet.
 - [**Troobleshooting et FAQ**](#troobleshooting-et-faq)
   - Problèmes communs que les développeurs ou les utilisateurs pourraient rencontrer et leurs solutions.
-- [**Contribuer**](#contribuer)
-  - Directives pour contribuer au projet, incluant le style de code, la stratégie de branching, et le processus de pull request.
 
 
+# Aperçu du Projet
 
 ## Objectif du projet EasySave
 
