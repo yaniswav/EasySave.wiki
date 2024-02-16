@@ -2,6 +2,32 @@
 
 Bienvenue sur le wiki du projet **EasySave** développé par **ProSoft**. Ce projet vise à fournir une solution de sauvegarde robuste, flexible et facile à utiliser pour des environnements professionnels et personnels. Notre objectif est de créer un logiciel capable de gérer efficacement divers types de sauvegardes, offrant à la fois fiabilité et simplicité d'utilisation.
 
+
+# Table des Matières
+
+- [**Aperçu du Projet**](#aperçu-du-projet)
+  - Description de haut niveau et objectifs du projet.
+- [**Démarrage Rapide**](#démarrage-rapide)
+  - Étapes pour configurer l'environnement de développement, incluant les prérequis comme Visual Studio 2019 et .NET Core 5.X.
+- [**Architecture**](#architecture)
+  - Vue d'ensemble de l'architecture du projet, incluant si possible un diagramme, et des descriptions brèves des composants principaux.
+- [**Explication du Code**](#explication-du-code)
+  - Analyse des modules/classes clés, en se concentrant sur `BackupModel.cs`, `ConfigModel.cs`, `LoggingModel.cs`, `StateModel.cs`, et les vues et viewmodels pour l'interface WPF.
+- [**Logique des Travaux de Sauvegarde**](#logique-des-travaux-de-sauvegarde)
+  - Explication détaillée de la création, gestion, et exécution des travaux de sauvegarde, en soulignant les différences entre les sauvegardes complètes et différentielles.
+- [**Journalisation et Gestion de l'État**](#journalisation-et-gestion-de-létat)
+  - Aperçus sur la manière dont l'application enregistre les activités et gère l'état, en mettant l'accent sur la structure et le but des fichiers de log et d'état.
+- [**Guide de l'Interface Utilisateur**](#guide-de-linterface-utilisateur)
+  - Pour la version 2.0 et au-delà, inclure un guide sur l'interface utilisateur WPF, expliquant les principales fenêtres et interactions utilisateur.
+- [**Meilleures Pratiques et Décisions de Conception**](#meilleures-pratiques-et-décisions-de-conception)
+  - Discussion sur pourquoi certains modèles (par exemple, le modèle de commande, MVC, MVVM) ont été choisis et comment ils bénéficient au projet.
+- [**Troobleshooting et FAQ**](#troobleshooting-et-faq)
+  - Problèmes communs que les développeurs ou les utilisateurs pourraient rencontrer et leurs solutions.
+- [**Contribuer**](#contribuer)
+  - Directives pour contribuer au projet, incluant le style de code, la stratégie de branching, et le processus de pull request.
+
+
+
 ## Objectif du projet EasySave
 
 Le projet **EasySave** a pour but de développer un logiciel de sauvegarde qui se distingue par sa facilité d'utilisation et sa robustesse. Il permet de créer jusqu'à cinq travaux de sauvegarde différents, avec la possibilité d'exécuter des sauvegardes complètes ou différentielles. Le logiciel est conçu pour être utilisable par des utilisateurs anglophones et francophones.
@@ -29,28 +55,6 @@ Nous espérons que ce wiki fournira toutes les informations nécessaires pour vo
 
 
 
-# Table des Matières
-
-- [**Aperçu du Projet**](#aperçu-du-projet)
-  - Description de haut niveau et objectifs du projet.
-- [**Démarrage Rapide**](#démarrage-rapide)
-  - Étapes pour configurer l'environnement de développement, incluant les prérequis comme Visual Studio 2019 et .NET Core 5.X.
-- [**Architecture**](#architecture)
-  - Vue d'ensemble de l'architecture du projet, incluant si possible un diagramme, et des descriptions brèves des composants principaux.
-- [**Explication du Code**](#explication-du-code)
-  - Analyse des modules/classes clés, en se concentrant sur `BackupModel.cs`, `ConfigModel.cs`, `LoggingModel.cs`, `StateModel.cs`, et les vues et viewmodels pour l'interface WPF.
-- [**Logique des Travaux de Sauvegarde**](#logique-des-travaux-de-sauvegarde)
-  - Explication détaillée de la création, gestion, et exécution des travaux de sauvegarde, en soulignant les différences entre les sauvegardes complètes et différentielles.
-- [**Journalisation et Gestion de l'État**](#journalisation-et-gestion-de-létat)
-  - Aperçus sur la manière dont l'application enregistre les activités et gère l'état, en mettant l'accent sur la structure et le but des fichiers de log et d'état.
-- [**Guide de l'Interface Utilisateur**](#guide-de-linterface-utilisateur)
-  - Pour la version 2.0 et au-delà, inclure un guide sur l'interface utilisateur WPF, expliquant les principales fenêtres et interactions utilisateur.
-- [**Meilleures Pratiques et Décisions de Conception**](#meilleures-pratiques-et-décisions-de-conception)
-  - Discussion sur pourquoi certains modèles (par exemple, le modèle de commande, MVC, MVVM) ont été choisis et comment ils bénéficient au projet.
-- [**Troobleshooting et FAQ**](#troobleshooting-et-faq)
-  - Problèmes communs que les développeurs ou les utilisateurs pourraient rencontrer et leurs solutions.
-- [**Contribuer**](#contribuer)
-  - Directives pour contribuer au projet, incluant le style de code, la stratégie de branching, et le processus de pull request.
 
 
 # Démarrage Rapide
