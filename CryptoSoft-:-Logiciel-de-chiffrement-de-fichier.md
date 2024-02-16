@@ -11,7 +11,7 @@ Vous retrouverez le logiciel CryptoSoft dans le lien suivant : [CryptoSoft](http
 Pour utiliser CryptoSoft, il vous suffit de lancer la commande suivante dans le répertoire principal via l'interface de ligne de commande :
 `cryptosoft.exe fichier_liste répertoire_destination`
 
-# Fonctionnalité
+# Fonctionnalités
 
 La version déployée de CryptoSoft pour EasySave permet d'utiliser une liste de fichiers en tant que source, où chaque chemin de fichier contenu dans cette liste sera chiffré. Les fichiers chiffrés sont tous stockés dans une répertoire précis.
 
