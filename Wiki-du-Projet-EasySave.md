@@ -1,10 +1,10 @@
-# Page d'Introduction
+# Introduction
 
 Bienvenue sur le wiki du projet **EasySave** développé par **ProSoft**. Ce projet vise à fournir une solution de sauvegarde robuste, flexible et facile à utiliser pour des environnements professionnels et personnels. Notre objectif est de créer un logiciel capable de gérer efficacement divers types de sauvegardes, offrant à la fois fiabilité et simplicité d'utilisation.
 
 ## Objectif du projet EasySave
 
-Le projet **EasySave** a pour but de développer un logiciel de sauvegarde qui se distingue par sa facilité d'utilisation et sa robustesse. Il permet de créer jusqu'à cinq travaux de sauvegarde différents, avec la possibilité d'exécuter des sauvegardes complètes ou différentielles. Le logiciel est conçu pour être utilisable par des utilisateurs anglophones et francophones, rendant la sauvegarde des données accessible à un large public.
+Le projet **EasySave** a pour but de développer un logiciel de sauvegarde qui se distingue par sa facilité d'utilisation et sa robustesse. Il permet de créer jusqu'à cinq travaux de sauvegarde différents, avec la possibilité d'exécuter des sauvegardes complètes ou différentielles. Le logiciel est conçu pour être utilisable par des utilisateurs anglophones et francophones.
 
 ## Fonctionnalités
 
@@ -29,8 +29,6 @@ Nous espérons que ce wiki fournira toutes les informations nécessaires pour vo
 
 
 
-
-
 # Table des Matières
 
 - [**Aperçu du Projet**](#aperçu-du-projet)
@@ -49,14 +47,13 @@ Nous espérons que ce wiki fournira toutes les informations nécessaires pour vo
   - Pour la version 2.0 et au-delà, inclure un guide sur l'interface utilisateur WPF, expliquant les principales fenêtres et interactions utilisateur.
 - [**Meilleures Pratiques et Décisions de Conception**](#meilleures-pratiques-et-décisions-de-conception)
   - Discussion sur pourquoi certains modèles (par exemple, le modèle de commande, MVC, MVVM) ont été choisis et comment ils bénéficient au projet.
-- [**Dépannage et FAQ**](#dépannage-et-faq)
+- [**Troobleshooting et FAQ**](#troobleshooting-et-faq)
   - Problèmes communs que les développeurs ou les utilisateurs pourraient rencontrer et leurs solutions.
 - [**Contribuer**](#contribuer)
   - Directives pour contribuer au projet, incluant le style de code, la stratégie de branching, et le processus de pull request.
 
 
-
-# Commencer
+# Démarrage Rapide
 
 Cette section vous guidera à travers les étapes nécessaires pour obtenir une copie du projet EasySave sur votre machine locale, configurer l'environnement de développement, et exécuter le projet pour la première fois.
 
@@ -64,10 +61,7 @@ Cette section vous guidera à travers les étapes nécessaires pour obtenir une 
 
 Pour commencer, vous aurez besoin d'une copie locale du dépôt. Ouvrez un terminal et exécutez la commande suivante :
 
-git clone https://adresse_du_depot/EasySave.git
-
-
-Remplacez `https://adresse_du_depot/EasySave.git` par l'URL réelle du dépôt GitHub.
+git clone https://github.com/yaniswav/EasySave
 
 ## Configurer l'environnement de développement
 
@@ -94,14 +88,14 @@ Pour vérifier que tout fonctionne comme prévu, suivez ces étapes :
 - **Pour la version console (1.0)** : Essayez de créer un nouveau travail de sauvegarde en suivant les instructions à l'écran.
 - **Pour l'interface WPF (2.0 et ultérieure)** : Explorez les différentes fonctionnalités de l'interface utilisateur pour vous familiariser avec les options disponibles.
 
-Si vous rencontrez des problèmes, consultez la section [Dépannage](#Dépannage) ou soumettez un problème sur le dépôt GitHub du projet.
+Si vous rencontrez des problèmes, consultez la section [Troobleshooting et FAQ](#troobleshooting-et-FAQ) ou soumettez un problème sur le dépôt GitHub du projet.
 
 
 
 
 
 
-# 5. Architecture
+# Architecture
 
 L'architecture du projet EasySave est conçue pour être modulaire, flexible et extensible, permettant une évolution facile du logiciel à travers ses différentes versions. Cette section décrit l'organisation globale du projet, la circulation des données et l'interaction entre les différents composants.
 
@@ -129,15 +123,6 @@ Les interactions entre les composants d'EasySave sont conçues pour minimiser le
 - **Models et ViewModel** : Les `ViewModels` agissent comme intermédiaires entre les `Views` et les `Models`, récupérant les données nécessaires et répondant aux actions de l'utilisateur.
 - **ViewModels et Views** : Les `ViewModels` mettent à jour les `Views` avec les données les plus récentes, permettant une réactivité et une mise à jour en temps réel de l'interface utilisateur.
 
-## Diagramme de l'Architecture
-
-![Diagramme d'Architecture](lien_vers_un_diagramme_en_ligne)
-
-*Note* : Le diagramme ci-dessus illustre comment les différents composants d'EasySave interagissent entre eux, offrant une vue d'ensemble de l'architecture du logiciel.
-
----
-
-En résumé, l'architecture d'EasySave est conçue pour être robuste, modulaire et facilement extensible, soutenant efficacement le développement continu du projet.
 
 
 
