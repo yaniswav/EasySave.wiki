@@ -277,22 +277,6 @@ La **fenêtre principale** sert de tableau de bord pour l'application EasySave. 
 
 ![image](https://github.com/yaniswav/EasySave/assets/116546117/47765a9c-0fb5-4389-82f3-a76e5d63e5e2)
 
-### Création d'une tâche de sauvegarde
-
-1. **Créer une nouvelle tâche** : Cliquez sur le bouton `Nouvelle Tâche` pour ouvrir l'assistant de création de tâche.
-2. **Remplir les détails** : Entrez les informations nécessaires telles que le nom de la tâche, le répertoire source, le répertoire de destination et le type de sauvegarde (complet ou différentiel).
-3. **Sauvegarder** : Cliquez sur `Sauvegarder` pour ajouter la tâche à votre liste de tâches.
-
-### Gestion des tâches
-
-- **Modifier** : Sélectionnez une tâche et cliquez sur `Modifier` pour ajuster ses paramètres.
-- **Supprimer** : Pour supprimer une tâche, sélectionnez-la et cliquez sur `Supprimer`.
-
-### Exécution des tâches
-
-- **Exécuter une tâche** : Sélectionnez une tâche et cliquez sur `Exécuter` pour démarrer immédiatement la sauvegarde.
-- **Exécution séquentielle** : Pour exécuter plusieurs tâches à la suite, utilisez la fonction `Exécuter tout`.
-
 
 
 
@@ -335,12 +319,6 @@ Cette section vise à fournir des réponses aux problèmes courants et aux quest
 **Q : Où puis-je trouver plus d'informations sur la configuration des travaux de sauvegarde ?**
 
 **R :** Consultez la documentation utilisateur sur la page principale du Wiki pour des instructions détaillées sur la configuration des travaux de sauvegarde et les options disponibles.
-
-**Q : Comment puis-je contribuer au projet EasySave ?**
-
-**R :** Les contributions sont les bienvenues ! Consultez la section "Contribuer" pour obtenir des instructions sur la manière de soumettre des bugs, des demandes de fonctionnalités, et des pull requests.
-
-Si vous rencontrez un problème qui n'est pas couvert ici, n'hésitez pas à ouvrir un ticket sur le dépôt GitHub du projet ou à contacter l'équipe de support pour une assistance supplémentaire.
 
 
 ## Conclusion
