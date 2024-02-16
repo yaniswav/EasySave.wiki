@@ -349,7 +349,5 @@ Nous arrivons à la fin de ce wiki. Nous espérons que les informations fournies
 
 **Pour toute question supplémentaire**, n'hésitez pas à nous contacter.
 
-**Rappelez-vous, la clé d'un excellent wiki GitHub réside dans la capacité à rendre des informations complexes accessibles et compréhensibles.** Utilisez un langage clair et concis, évitez le jargon autant que possible. Décomposez les explications en sections digestes, utilisez des points pour les listes et incluez des extraits de code ou des diagrammes pour illustrer vos points.
-
 Merci d'avoir pris le temps de lire ce wiki. 
 
