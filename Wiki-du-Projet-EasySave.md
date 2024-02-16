@@ -277,7 +277,20 @@ La **fenêtre principale** sert de tableau de bord pour l'application EasySave. 
 
 ![image](https://github.com/yaniswav/EasySave/assets/116546117/47765a9c-0fb5-4389-82f3-a76e5d63e5e2)
 
+## Interface Principale d'EasySave
 
+Voici un guide rapide des fonctionnalités disponibles :
+
+- **Lister les sauvegardes** : Affiche une liste de toutes vos tâches de sauvegarde configurées. Vous pouvez voir les détails de chaque tâche et vérifier leur statut.
+- **Créer une sauvegarde** : Ouvre un formulaire où vous pouvez entrer les détails pour une nouvelle tâche de sauvegarde, tels que le nom, les chemins des répertoires source et cible, et le type de sauvegarde (complet ou différentiel).
+- **Exécuter une sauvegarde** : Permet de démarrer immédiatement le processus de sauvegarde pour une tâche sélectionnée. Vous devrez peut-être choisir parmi une liste si plusieurs tâches sont configurées.
+- **Modifier une sauvegarde** : Ouvre l'interface de modification pour une tâche de sauvegarde existante. Vous pouvez y ajuster tous les paramètres de la tâche, tels que les chemins des répertoires et le type de sauvegarde.
+- **Supprimer une sauvegarde** : Supprime la tâche de sauvegarde sélectionnée de la liste après une confirmation de votre part pour éviter les suppressions accidentelles.
+- **Quitter** : Ferme l'application EasySave.
+
+En haut à droite, le bouton **Langue** vous permet de basculer entre différentes langues, rendant l'application accessible à un public plus large et international.
+
+Chaque action est représentée par un bouton facile à lire et à sélectionner.
 
 
 # Troobleshooting et FAQ
