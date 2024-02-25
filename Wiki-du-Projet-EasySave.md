@@ -49,6 +49,70 @@ Ce wiki est destiné à un large éventail de publics, y compris :
 Nous espérons que ce wiki fournira toutes les informations nécessaires pour vous aider à utiliser, comprendre et contribuer à **EasySave**. Pour toute question ou suggestion, n'hésitez pas à nous contacter.
 
 
+# Structure du Code
+
+Le projet EasySave est structuré de manière à séparer clairement les différentes préoccupations du logiciel, ce qui facilite la maintenance, l'extension et la compréhension du code. Voici une explication détaillée de la structure du code et de la raison d'être de chaque composant.
+
+## EasySave/
+
+### Models/
+
+Les modèles contiennent la logique métier et les structures de données du projet. Ils sont le cœur de l'application et gèrent les données, les états et les opérations de sauvegarde.
+
+#### Backup/
+
+- **Types/** : Contient les classes spécifiques pour chaque type de sauvegarde (complet, différentiel). 
+  - **CompleteBackup.cs** : Implémente une sauvegarde complète, copiant tous les fichiers du répertoire source vers la destination.
+  - **DifferentialBackup.cs** : Gère les sauvegardes différentielles, copiant uniquement les fichiers modifiés ou ajoutés depuis la dernière sauvegarde complète.
+- **BackupJob.cs** : Classe abstraite de base pour les travaux de sauvegarde, définissant la structure et les fonctions communes.
+
+#### Config/
+
+- **BackupJobConfig.cs** : Gère la configuration des travaux de sauvegarde, y compris la sérialisation et la désérialisation des paramètres.
+- **ConfigModel.cs** : Centralise la configuration de l'application, gérant les paramètres globaux comme la langue et les chemins par défaut.
+- **LocaleConfig.cs** : Spécifie la configuration locale, permettant la prise en charge multilingue de l'application.
+
+#### Logging/
+
+- **Types/** : Offre des implémentations pour différents formats de journalisation.
+  - **JsonLogger.cs** : Permet la journalisation au format JSON, facilitant l'analyse et le traitement des logs.
+  - **XmlLogger.cs** : Supporte la journalisation au format XML, offrant une alternative pour les environnements qui préfèrent ce format.
+- **LoggingModel.cs** : Classe de base pour la journalisation, définissant l'interface commune pour les loggers.
+
+#### State/
+
+- **StateModel.cs** : Suit l'état d'avancement des travaux de sauvegarde, permettant un suivi en temps réel et la reprise sur erreur.
+
+### Views/
+
+Contient les interfaces utilisateur pour la version WPF de l'application, utilisant le format .axaml pour définir les éléments graphiques.
+
+- **MainWindow.axaml / .cs** : Fenêtre principale de l'application, présentant l'interface utilisateur et les interactions possibles.
+
+### ViewModels/
+
+Les ViewModel servent de pont entre les Models et les Views, appliquant le pattern MVVM pour séparer la logique d'affichage de la logique métier.
+
+- **BackupVM.cs**, **CommunicationVM.cs**, **CreateBackupVM.cs**, etc. : Chaque ViewModel correspond à une fonctionnalité spécifique de l'interface utilisateur, gérant les données et les interactions pour cette vue.
+
+## EasySaveConsole/
+
+Contient le point d'entrée pour la version console de l'application, offrant une alternative d'interface utilisateur.
+
+- **Program.cs** : Exécute l'application console, permettant l'utilisation de EasySave sans interface graphique.
+
+## EasySaveGUI/
+
+Version graphique de l'application, utilisant WPF pour une interface utilisateur riche.
+
+- **App.axaml / .cs** : Configure et lance l'application WPF.
+- **Views/** : Contient les fichiers .axaml pour les différentes fenêtres de l'application.
+
+## Documentation/
+
+- **UserManual.md** et **TechnicalSupport.md** : Fournissent des informations essentielles pour les utilisateurs et le support technique, respectivement.
+
+Cette structure claire et modulaire permet à EasySave de gérer efficacement les différentes aspects de la sauvegarde de données, de la configuration à l'exécution, tout en offrant une expérience utilisateur conviviale et accessible.
 
 
 
